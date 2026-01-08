@@ -1,0 +1,689 @@
+/* Basic page styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+section {
+  padding: 40px 20px;
+  margin: 0 auto;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+#section1 {
+  min-height: 10vh; /* Adjust this height if needed */
+  background-color: #ecf0f1; /* Light Gray */
+  color: #2c3e50; /* Dark Blue text */
+  display: flex;
+  justify-content: flex-start; /* Align content to the left */
+  align-items: center; /* Center the content vertically */
+  text-align: left; /* Align the text within the container to the left */
+  padding-left: 20px; /* Add some padding from the left */
+}
+
+#section1 h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+/* Make the height of each section responsive */
+
+h1, h2, h3 {
+  color: #333;
+}
+
+/* General styling for div containers */
+div {
+  margin: 20px auto;
+  max-width: 900px;
+}
+
+
+/* Introduction Section */
+#section2 {
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+#section2 h2 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+#introductionContent {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Background Section */
+#section3 {
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+#section3 h2 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+#motivationContent {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+#section3 h3 {
+  font-size: 20px;
+  color: #2c3e50;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+#researchQuestions {
+  list-style-type: none; /* Remove default list style */
+  padding: 0;
+}
+
+#researchQuestions li {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 8px;
+  padding-left: 1em;
+  text-indent: -1em; /* Outdent for custom bullet */
+  position: relative;
+}
+
+#researchQuestions li::before {
+  content: "-> "; /* Custom bullet */
+  color: #2c3e50;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+/* Basics Section */
+#section4 {
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+#section4 h2 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+#section4 h4 {
+  font-size: 18px;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+#section4 p {
+  font-size: 16px;
+  color: #333;
+  margin-left: 20px; /* Indent to distinguish from titles */
+  line-height: 1.6;
+}
+
+/* Graphs and Explanation Section */
+#section5 {
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+#section5 h2 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+
+
+  
+/* Specific styles for each chart */
+#section6 {
+  padding: 20px;
+  background-color: #ffffff; /* White background */
+}
+
+#section6 h2 {
+  text-align: left;
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+#section6 .content {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 60px; /* Increase gap to 60px for more spacing */
+  width: 100%;
+}
+
+
+#radarChart {
+  width: 45%; /* Adjust width for better spacing */
+  height: 600px;
+  background-color: white;
+  display: block;
+  padding: 10px;
+}
+
+#radarChart svg {
+  background-color: transparent;
+}
+
+#radarChart circle {
+  fill: none;
+  stroke: #000; /* Dark stroke */
+  stroke-width: 0.5;
+}
+
+#radarChart line {
+  stroke: black;
+  stroke-width: 1;
+}
+
+#radarChart_theory {
+  width: 50%; /* Increased width for theory content */
+  background-color: white;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+#radarChart_theory h3 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #2c3e50;
+}
+
+#radarChart_theory ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+#radarChart_theory p,
+#radarChart_theory ul li {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.5;
+}
+
+
+/*================================================================*/
+
+/* 5.2 Bar Chart */
+#section7 {
+  padding: 20px;
+  background-color: #ffffff; /* White background */
+}
+
+#section7 h3 {
+  text-align: center;
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+#section7 .content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+#barChartContainer {
+  width: 60%;
+  position: relative;
+}
+
+#barChart {
+  width: 100%;
+  height: 600px;
+  border: 1px solid #ccc;
+  overflow-y: auto;
+}
+
+/* Styling for hover information box */
+.hover-info {
+  position: absolute;
+  display: none;
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  color: #333;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  pointer-events: none; /* Prevents interference with mouse events */
+}
+
+/* Theory section styling */
+#barChart_theory {
+  width: 35%;
+  background-color: #fff;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+#barChart_theory h3 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #2c3e50;
+}
+
+/* Hover effect for bars */
+.bar:hover {
+  fill: #ff7f0e;
+}
+
+/* Custom scrollbar styling */
+#barChart::-webkit-scrollbar {
+  width: 10px;
+}
+
+#barChart::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+#barChart::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+
+#barChart::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+
+
+
+
+/*================================================*/
+/* 5.3 Stacked Area Graph */
+#section8 {
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+#stackedArea {
+  width: 100%;
+  height: 400px;
+  border: 1px solid #ccc;
+  background-color: #ffffff;
+}
+
+#section8 h3 {
+  text-align: center;
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Styling the legend box and position */
+.legend-box {
+  background-color: white;
+  border: 1px solid #333;
+  padding: 10px;
+  font-size: 14px;
+  display: inline-block; /* Restrict border to legend box only */
+  margin-left: 20px;
+}
+
+.legend-box .legend {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tooltip {
+  position: absolute;
+  background-color: #333;
+  color: #fff;
+  padding: 5px;
+  border-radius: 3px;
+  font-size: 12px;
+  pointer-events: none;
+}
+
+/* Theory text below the chart */
+#stackedAreaTheory {
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  text-align: left;
+}
+
+
+
+/*==============================================*/
+
+/* 5.4 Maps of Pollutants */
+#pollutantMaps {
+  width: 600px; /* Match the SVG width */
+  height: 400px; /* Match the SVG height */
+}
+/*================================================*/
+
+/* 5.6 Stacked Area Graph */
+#section11 {
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+#stackedArea2 {
+  width: 100%;
+  height: 400px;
+  border: 1px solid #ccc;
+  background-color: #ffffff;
+}
+
+#section11 h3 {
+  text-align: center;
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Legend box styling */
+.legend-box {
+  background-color: white;
+  border: 1px solid #333;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Theory text styling */
+#stackedAreaTheory2 {
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  text-align: left;
+}
+
+
+/*================================================*/
+/* 5.7 Circular Packing */
+/* 5.7 Circular Packing */
+#section12 {
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+#section12 h3 {
+  text-align: center;
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+#section12 .content {
+  display: flex;
+  justify-content: flex-start; /* Align items to the left */
+  gap: 20px;
+}
+
+#circularPacking {
+  width: 80%; /* Reduce width for smaller diagram */
+  height: 400px; /* Reduce height */
+  border: 1px solid #ccc;
+  background-color: #ffffff;
+  margin: 0 auto; /* Center the diagram */
+  position: relative;
+}
+
+#circularPackingIntro {
+  width: 30%; /* Intro section on the right */
+  padding-left: 20px;
+  font-size: 16px;
+  color: #333;
+  text-align: left;
+}
+
+#circularPackingTheory {
+  margin-top: 20px; /* Additional space below the main content */
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  text-align: left;
+  width: 80%; /* Use full width for detailed explanation */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Legend styling */
+.legend-box {
+  background-color: #ffffff;
+  border: 1px solid #333;
+  padding: 5px;
+  font-size: 14px;
+  width: 120px; /* Ensure the width is enough for labels */
+  position: absolute;
+  top: 20px;  /* Position near the top right */
+  right: 20px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.3); /* Add subtle shadow for visibility */
+}
+
+
+/*================================================*/
+
+/* 5.8 Heatmap */
+/* 5.8 Heatmap */
+#section13 {
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+#section13 h3 {
+  text-align: center;
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+#heatmap {
+  width: 100%;
+  height: 400px;
+  border: 1px solid #ccc;
+  background-color: #ffffff;
+  margin-bottom: 20px;
+}
+
+#heatmapExplanation {
+  padding: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  background-color: #ffffff; /* Set background to white */
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left; /* Align text to the left */
+}
+
+
+
+
+
+/*================================================*/
+/* 5.9 Line Graphs */
+#section14 {
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+#lineGraphs {
+  width: 100%;
+  height: 500px; /* Increased height for better layout */
+  border: 1px solid #ccc;
+  background-color: #ffffff; /* Set to white */
+  margin: 0 auto;
+  padding-top: 20px;
+  position: relative;
+}
+
+#yearSliderContainer {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#yearSlider {
+  margin: 0 10px;
+}
+
+#lineGraphsExplanation {
+  padding: 20px;
+  font-size: 16px;
+  color: #333;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+  border-radius: 8px;
+  text-align: left; /* Left-align all text */
+}
+
+.legend-box {
+  position: absolute;
+  right: 20px; /* Adjust the position further right */
+  top: 60px; /* Adjust the position vertically */
+  background-color: #f9f9f9;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+
+
+/*================================================*/
+/* 5.11 Prediction Graph */
+#section16 {
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+
+#predictionGraphControls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+#predictionGraph {
+  width: 100%;
+  height: 400px;
+  border: 1px solid #ccc;
+  background-color: #ffffff; /* Changed to white */
+}
+
+#predictionGraphExplanation {
+  padding: 20px;
+  font-size: 16px;
+  color: #333;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+/*================================================*/
+
+/*  Conclusion Section Styling  */
+#section17 {
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+#section17 h2 {
+  text-align: center;
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+#conclusionContent {
+  background-color: #ffffff;
+  color: #333;
+  padding: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+#conclusionContent strong {
+  color: #000;
+}
+
+/*================================================*/
+
+/* Data Credits Section Styling */
+#section18 {
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+#section18 h2 {
+  text-align: center;
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+#dataCreditsContent {
+  background-color: #ffffff;
+  color: #333;
+  padding: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+#dataCreditsContent a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+#dataCreditsContent a:hover {
+  text-decoration: underline;
+}
+
+#dataCreditsContent p {
+  margin-bottom: 15px;
+}
+
+/*================================================*/

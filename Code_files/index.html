@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrollytelling D3 Project</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <!-- Include your data loading script -->
+  <script type="module" src="d3_load_data.js"></script>
+  <!-- Include your radar chart script -->
+  <script type="module" src="d3_utils.js"></script>
+  <script type="module" src="Theory.js"></script>
+  <script type="module" src="d3_radar_chart.js"></script>
+  <script type="module" src="d3_bar_chart.js"></script>
+  <script type="module" src="d3_stackedArea_chart.js"></script>
+  <script type="module" src="./d3_choropleth_map.js"></script>
+  <script type="module" src="d3_stackedArea_chart2.js"></script>
+  <script type="module" src="d3_circular_pack_chart.js"></script>
+  <script type="module" src="d3_Heatmap.js"></script>
+  <script type="module" src="d3_Line_graph.js"></script>
+  <script type="module" src="prediction_graph.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/ml-regression-polynomial"></script>
+<script type="module">
+  const PolynomialRegression = window.PolynomialRegression;
+  // Use PolynomialRegression here
+</script>
+  <!-- <script src="d3_stackedArea_chart.js"></script> -->
+</head>
+<body>
+  <!-- Topic Section -->
+  <section id="section1">
+    <h1>Air Quality and temperature in Australian Capital Territory</h1>
+  </section>
+
+  <!-- Introduction Section -->
+  <section id="section2">
+    <h2>Introduction</h2>
+    <p id="introductionContent"></p>
+  </section>
+
+  <!-- Background Section -->
+  <section id="section3">
+    <h2>Background</h2>
+    <p id="motivationContent"></p>
+    <h3>Research Questions</h3>
+    <ul id="researchQuestions"></ul>
+  </section>
+
+
+  <!-- Basics Section -->
+  <section id="section4">
+    <h2>Basics</h2>
+  </section>
+
+  <!-- Graphs Explanation -->
+  <section id="section5">
+    <h2>Graphs and their explanation</h2>
+  </section>
+
+  <section id="section6">
+    <h2>Radar Chart of Total Emissions</h2>
+    <div class="content">
+        <div id="radarChart"></div>
+        <div id="radarChart_theory"></div> 
+        <button onclick="downloadRadarChart()">Download Radar Chart</button>
+    </div>
+</section>
+
+ <!-- 5.2 Bar Chart Section -->
+<section id="section7">
+  <div class="content">
+    <div id="barChart_theory"></div> <!-- Theory section for the bar chart -->
+    <div id="barChartContainer">
+      <h3>Bar Chart of all emission particles</h3>
+      <div id="barChart"></div>
+      <div id="hoverInfo" class="hover-info"></div> <!-- Hover info box for mean, median, and mode -->
+      <button onclick="downloadBarChart()">Download Bar Chart</button>
+    </div>
+  </div>
+</section>
+
+
+
+ <!-- 5.3 Stacked Area Graph -->
+<section id="section8">
+  <h3>Stacked Area Graph of Emissions over the Years</h3>
+  <div id="stackedArea"></div>
+  <div id="stackedAreaTheory"></div>
+  <button onclick="downloadStackedAreaChart()">Download Stacked Area Chart</button>
+</section>
+
+
+  <!-- 5.4 Maps of Pollutants -->
+  <section id="section9">
+    <h3>Maps of Pollutants</h3>
+    <div id="pollutantMaps"></div>
+  </section>
+
+  <!-- 5.5 Explanation of Maps -->
+  <section id="section10">
+    <h3>Explanation of the Maps</h3>
+  </section>
+
+
+
+ <!-- 5.6 Stacked Area Graph -->
+<section id="section11">
+  <h3>Stacked Area Graph of Pollutants</h3>
+  <div id="stackedArea2"></div>
+  <div id="stackedAreaTheory2"></div>
+  <button onclick="downloadStackedAreaChart2()">Download Stacked Area Chart 2</button>
+</section>
+
+
+<!-- 5.7 Circular Packing -->
+<section id="section12">
+  <h3>Circular Packing of chemicals</h3>
+  <div class="content">
+    <div id="circularPacking"></div>
+    <div id="circularPackingIntro"></div> <!-- Introductory theory content -->
+  </div>
+  <button onclick="downloadCircularPacking()">Download Circular Packing Chart</button>
+  <div id="circularPackingTheory"></div>
+</section>
+
+
+<!-- 5.8 Heatmap -->
+<section id="section13">
+  <h3>Heatmap</h3>
+  <div id="heatmap"></div>
+  <button onclick="downloadHeatmap()">Download Heatmap</button>
+  <div id="heatmapExplanation"></div> <!-- Placeholder for Heatmap Explanation -->
+</section>
+
+
+<!-- 5.9 Line Graphs -->
+<section id="section14">
+  <h3>Line Graphs</h3>
+  <div id="lineGraphs"></div>
+  <button onclick="downloadLineChart()">Download Line Chart</button>
+  <div id="lineGraphsExplanation"></div> <!-- Explanation section will be filled in with Theory.js -->
+</section>
+
+
+<!-- Prediction Graph Area with Radio Buttons and Slider -->
+<section id="section16">
+  <h3>Prediction Graph Area</h3>
+  <div id="predictionGraphControls">
+      <label>Select Pollutant:</label>
+      <label><input type="radio" name="pollutant" value="CO" checked> CO</label>
+      <label><input type="radio" name="pollutant" value="O3"> O3</label>
+      <label><input type="radio" name="pollutant" value="PM10"> PM10</label>
+      <label><input type="radio" name="pollutant" value="NO2"> NO2</label>
+      <label><input type="radio" name="pollutant" value="PM25"> PM2.5</label>
+      
+      <label for="yearSelect">Select Prediction Year:</label>
+      <select id="yearSelect">
+          <option value="2025">2025</option>
+          <option value="2026">2026</option>
+          <option value="2027">2027</option>
+          <option value="2028">2028</option>
+          <option value="2029">2029</option>
+          <option value="2030">2030</option>
+      </select>
+      <span id="selectedYear">2025</span>
+  </div>
+  <div id="predictionGraph"></div>
+  <button onclick="downloadPredictionGraph()">Download Prediction Graph</button>
+  <div id="predictionGraphExplanation"></div> <!-- Explanation section for theory -->
+</section>
+
+
+<!-- Conclusion Section -->
+<section id="section17">
+  <h2>Conclusion</h2>
+  <div id="conclusionContent"></div> <!-- Content will be populated via Theory.js -->
+</section>
+
+
+<!-- Data Credits Section -->
+<section id="section18">
+  <h2>Data Credits</h2>
+  <div id="dataCreditsContent"></div> <!-- Content will be populated via Theory.js -->
+</section>
+
+
+  <script src="d3.js"></script>
+</body>
+</html>
